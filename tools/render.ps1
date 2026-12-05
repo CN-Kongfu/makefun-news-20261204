@@ -192,7 +192,7 @@ Line 40 193 984 193 '#182F35' 2
 
 $cards = @(
     @{X=40;Y=212;Region='GULF / STRAIT OF HORMUZ';Title=@('F-16 pilot','rescued');Body=@('Jet down near Hormuz;','cause still under investigation.');Source='AIR & SPACE FORCES';Icon='rescue';Accent='#176E75'},
-    @{X=524;Y=212;Region='TECHNOLOGY / TAIWAN - U.S.';Title=@('TSMC pledges','$100bn more');Body=@('Arizona expansion announced.','Total U.S. pledge: $365bn.');Source='REUTERS / AL JAZEERA';Icon='chip';Accent='#176E75'},
+    @{X=524;Y=212;Region='TECHNOLOGY / TAIWAN - U.S.';Title=@('TSMC: fifth U.S. fab','breaks ground');Body=@('Arizona expansion advances.','U.S. investment plan: $265bn.');Source='TSMC / REUTERS';Icon='chip';Accent='#176E75'},
     @{X=40;Y=462;Region='EUROPE / UKRAINE';Title=@('Winter crisis:','IRC sounds alarm');Body=@('Attacks leave homes cold;','aid group calls for support.');Source='INTERNATIONAL RESCUE COMMITTEE';Icon='winter';Accent='#476B84'},
     @{X=524;Y=462;Region='AFRICA / DR CONGO';Title=@('Goma marches','for peace');Body=@('Rallies mark one year since','DR Congo-Rwanda accord.');Source='AFRICANEWS';Icon='peace';Accent='#52704C'},
     @{X=40;Y=712;Region='CARIBBEAN / CUBA';Title=@('Leaflets dropped','over Havana');Body=@('Cuba condemns the flight;','plane later lands in Florida.');Source='CBC / REUTERS';Icon='havana';Accent='#AA653E'},

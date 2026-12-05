@@ -10,14 +10,15 @@
 - 图上措辞：F-16 pilot rescued；Jet down near Hormuz; cause still under investigation.
 - 边界：未把“被伊朗击落”当作事实，没有画导弹命中或爆炸。报道后来引述美军中央司令部：原因仍在调查，飞行员状况良好。
 
-## 2. 台湾与美国：台积电宣布追加 1000 亿美元投资
+## 2. 台湾与美国：台积电第五座亚利桑那晶圆厂动土
 
-- 来源：[Reuters，经 BNN Bloomberg 刊载，TSMC says it will boost U.S. investment by US$100 billion as Trump breaks ground on Arizona expansion](https://www.bnnbloomberg.ca/business/company-news/2026/12/04/trump-to-break-ground-on-tsmc-arizona-expansion-at-heart-of-us-chipmaking-push/)。
-- 首次发表元数据：2026-12-04 21:55:00 UTC；页面显示当日报道。
-- 交叉核实：[Al Jazeera，Trump joins TSMC groundbreaking for Arizona chip campus](https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus)，2026-12-04 21:02:42 UTC。
-- 核实事实：台积电在亚利桑那扩建动工仪式上宣布追加 1000 亿美元美国投资计划，将总额提升至 3650 亿美元。
-- 图上措辞：TSMC pledges $100bn more；Arizona expansion announced. Total U.S. pledge: $365bn.
-- 边界：pledges 表示宣布的投资承诺，不意味着已支出、工厂已建成或就业已兑现。
+- 当日事件来源：[TSMC，TSMC Celebrates Continued U.S. Expansion](https://pr.tsmc.com/english/news/3358)。
+- 事件及官方发布日期：2026-12-04；官方公告以美国亚利桑那州凤凰城当地日期落款，确认第五座先进晶圆厂动土及南园区启用。
+- 后续澄清来源：[Reuters，经 AOL 刊载，TSMC says it has not increased US investment pledge after Trump comments](https://www.aol.com/articles/tsmc-says-not-increased-investment-014625000.html)。报道发表于 2026-12-05，路透社电头为美国当地 12 月 4 日；公司回应称，对美投资计划仍为 2650 亿美元，所提 1000 亿美元已包含在此前披露的计划中。
+- 核实事实：12 月 4 日的当日事件是第五座亚利桑那晶圆厂动土；2650 亿美元是澄清后的既有投资计划总额，不是当日新增投资。
+- 图上措辞：TSMC: fifth U.S. fab / breaks ground；Arizona expansion advances. / U.S. investment plan: $265bn.
+- 更正记录：原稿依据 [Reuters／BNN Bloomberg 的早期报道](https://www.bnnbloomberg.ca/business/company-news/2026/12/04/trump-to-break-ground-on-tsmc-arizona-expansion-at-heart-of-us-chipmaking-push/)及 [Al Jazeera 当日报道](https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus)，写成“追加 1000 亿美元、总额 3650 亿美元”；现据公司澄清更正，早期链接仅保留用于追溯。
+- 边界：动土不等于投产；投资计划不等于已支出金额。后续澄清只用于修正背景金额，不作为 12 月 4 日新宣布投资的依据。
 
 ## 3. 乌克兰：国际救援委员会发布冬季人道警报
 
